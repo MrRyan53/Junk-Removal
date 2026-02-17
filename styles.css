@@ -1,0 +1,42 @@
+.pricing-calculator {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-calculator h2 {
+    text-align: center;
+    color: #333;
+}
+
+.pricing-calculator label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #666;
+}
+
+.pricing-calculator input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.pricing-calculator button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.pricing-calculator button:hover {
+    background-color: #218838;
+}
